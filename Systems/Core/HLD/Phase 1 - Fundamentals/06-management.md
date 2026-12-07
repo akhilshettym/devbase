@@ -205,7 +205,7 @@ When physical RAM fills up, the OS kernel reclaims pages using eviction policies
                       │
                       ▼
      ┌─────────────────────────────────┐
-     │ TLB Cache Lookup (MMU Hardware)  │
+     │ TLB Cache Lookup (MMU Hardware) │
      └────────────────┬────────────────┘
                       │
             ┌─────────┴─────────┐
@@ -214,7 +214,7 @@ When physical RAM fills up, the OS kernel reclaims pages using eviction policies
      (PFN: 0x1A2B)              │
             │                   ▼
             │      ┌───────────────────────────────────────────┐
-            │      │ Hardware Page Table Walk (CR3 Control Reg) │
+            │      │ Hardware Page Table Walk (CR3 Control Reg)│
             │      │ 1. PML4 -> 2. PDPT -> 3. PD -> 4. PT      │
             │      └────────────────────┬──────────────────────┘
             │                           │

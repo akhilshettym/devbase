@@ -157,7 +157,7 @@ A critical benchmarking bug where load-testing tools generate requests on a sing
 │                                  ▼                                           │
 │                       ┌─────────────────────┐                                │
 │                       │ Request Queue       │ <── 3. QUEUING DELAY           │
-│                       │ (M/M/1 Queue Model) │     (Scales near 100% CPU)    │
+│                       │ (M/M/1 Queue Model) │     (Scales near 100% CPU)     │
 │                       └──────────┬──────────┘                                │
 │                                  │                                           │
 │                                  ▼                                           │
